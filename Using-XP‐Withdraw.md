@@ -20,12 +20,11 @@ To withdraw XP into a Bottle you need to hold an empty glass bottle in your main
 
 ## Giving
 To reimburse the XP into your Bar and Mending Tools, hold the Bottle of XP and throw it.
+**Info:** this feature can be disabled in the settings under `summon_silverfish`
 When throwing a XP Bottle there is a specific chance of a Silverfish spawning.
 * 315 XP: 10%
 * 945 XP: 25%
 * 2400 XP: 50%
 
-**Info:** this feature can be disabled in the settings under ˋsummon_silverfishˋ
-
 ## Combining
-**Info:** this feature can be disabled in the settings under ˋcombine_1ˋ and ˋcombine_2ˋ
+**Info:** this feature can be disabled in the settings under `combine_1` and `combine_2`
